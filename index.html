@@ -693,6 +693,11 @@
             transition: transform 0.3s ease;
         }
         
+        .product-slider .vitrectomy-cutter-image {
+            object-fit: contain;
+            background-color: white;
+        }
+
         /* 移动端响应式样式 */
         @media (max-width: 768px) {
             #about .product-slider {
@@ -858,7 +863,7 @@
             <div class="home-slider">
                 <div class="product-slider">
                     <div><img src="/image/img09.jpg" alt="ALMIC Product 1"></div>
-                    <div><img src="/image/img08.jpg" alt="ALMIC Product 9"></div>
+                    <div><img src="/image/vitrectomy-cutter.png" alt="Vitrectomy Cutter" class="vitrectomy-cutter-image"></div>
                 </div>
 
                 <a href="#products" class="home-button" data-i18n="viewProducts">
@@ -912,7 +917,7 @@
                 <h3 class="text-xl md:text-2xl font-semibold mb-6 text-center" data-i18n="vitrectomyProbe">核心产品</h3>
                 <div class="grid md:grid-cols-2 gap-12 items-center">
                     <div class="relative">
-                        <img src="/image/img08.jpg" alt="Vitrectomy Probe" class="rounded-lg shadow-lg w-full">
+                        <img src="/image/vitrectomy-cutter.png" alt="Vitrectomy Cutter" class="rounded-lg shadow-lg w-full">
                         <span class="absolute top-4 right-4 bg-yellow-200 text-yellow-800 px-3 py-1 rounded-full text-sm" data-i18n="patentProduct">专利产品</span>
                     </div>
                     <div>
@@ -1246,7 +1251,7 @@
                 </svg>
             </button>
             <h3 class="text-2xl font-semibold text-primary mb-6" data-i18n="vitrectomyProbe">玻璃体切割刀</h3>
-            <img src="/image/img08.jpg" alt="Vitrectomy Probe" class="rounded-lg shadow-lg w-full">
+            <img src="/image/vitrectomy-cutter.png" alt="Vitrectomy Cutter" class="rounded-lg shadow-lg w-full">
 
             <!-- 产品特点 -->
             <div class="border-t border-gray-200 pt-8">
